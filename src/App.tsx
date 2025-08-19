@@ -12,7 +12,7 @@ function App() {
         <MainLinkCard />
         <SocialLinks />
         {/* Footer pinned to bottom */}
-        <div className="mt-auto pt-6 text-center text-sm font-medium text-white/90">
+        <div className="mt-auto pt-6 mb-20 text-center text-sm font-medium text-white/90">
           Join our WhatsApp Channel:{" "}
           <a
             href="https://whatsapp.com/channel/0029Vb70aOMEVccHxEFyov1Z"
