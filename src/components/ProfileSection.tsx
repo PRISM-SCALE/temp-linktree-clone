@@ -5,15 +5,11 @@ const ProfileSection: React.FC = () => {
     <div className="text-center mb-8">
       <div className="flex items-center justify-center">
         <img
-          src="/headerlogo.webp"
+          src="https://prismscales3.s3.ap-southeast-1.amazonaws.com/branding-prismscale-assets/vst-tractor-and-tiller-parts-removebg-preview.png"
           alt="VST Tillers Tractors Logo"
           className="h-24 w-auto object-contain block"
         />
       </div>
-
-      <h1 className="text-2xl font-bold text-white mb-3">
-        VST Tillers Tractors
-      </h1>
 
       <p className="text-white/90 text-sm leading-relaxed px-4">
         Welcome to VST Tillers Tractors! Tap the card to explore our site &
