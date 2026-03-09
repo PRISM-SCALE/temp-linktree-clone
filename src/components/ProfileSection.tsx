@@ -5,9 +5,9 @@ const ProfileSection: React.FC = () => {
     <div className="text-center mb-8">
       <div className="flex items-center justify-center">
         <img
-          src="https://prismscales3.s3.ap-southeast-1.amazonaws.com/branding-prismscale-assets/vst-tractor-and-tiller-parts-removebg-preview.png"
+          src="https://prismscales3.s3.ap-southeast-1.amazonaws.com/branding-prismscale-assets/Gemini_Generated_Image_gf9iiagf9iiagf9i.png"
           alt="VST Tillers Tractors Logo"
-          className="h-32 w-auto object-contain block"
+          className="h-32 w-auto object-contain block mix-blend-screen"
         />
       </div>
 
