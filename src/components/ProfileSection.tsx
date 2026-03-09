@@ -7,7 +7,7 @@ const ProfileSection: React.FC = () => {
         <img
           src="https://prismscales3.s3.ap-southeast-1.amazonaws.com/branding-prismscale-assets/vst-tractor-and-tiller-parts-removebg-preview.png"
           alt="VST Tillers Tractors Logo"
-          className="h-24 w-auto object-contain block"
+          className="h-32 w-auto object-contain block"
         />
       </div>
 
