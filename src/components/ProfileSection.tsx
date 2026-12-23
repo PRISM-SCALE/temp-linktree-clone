@@ -2,18 +2,18 @@ import React from "react";
 
 const ProfileSection: React.FC = () => {
   return (
-    <div className="text-center mb-8">
-      <div className="flex items-center justify-center mb-6">
+    <div className="text-center mb-7">
+      <h1 className="flex items-center justify-center mb-5">
         <img
           src="/vst-logo.webp"
-          alt="VST Tillers Tractors Logo"
+          alt="VST Tillers Tractors Ltd."
           width={640}
           height={220}
-          className="w-64 h-auto"
+          className="w-52 h-auto"
         />
-      </div>
+      </h1>
 
-      <p className="text-white/90 text-sm leading-relaxed px-4">
+      <p className="mx-auto max-w-sm text-pretty text-white/90 text-[15px] leading-relaxed min-[400px]:text-base min-[400px]:leading-relaxed">
         Welcome to VST Tillers Tractors! Tap the card to explore our site &
         follow our socials below for the latest updates, news & innovations.
       </p>

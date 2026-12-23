@@ -4,7 +4,7 @@ import { Facebook, Instagram, Linkedin, Youtube } from 'lucide-react';
 const SocialLinks: React.FC = () => {
   const socialPlatforms = [
     { name: 'Facebook', icon: Facebook, href: 'https://www.facebook.com/vsttillers' },
-    { name: 'Instagram', icon: Instagram, href: 'https://instagram.com/vsttillerstractors' },
+    { name: 'Instagram', icon: Instagram, href: 'https://www.instagram.com/vsttillerstractors_official/' },
     { name: 'LinkedIn', icon: Linkedin, href: 'https://www.linkedin.com/company/vsttillers' },
     { name: 'YouTube', icon: Youtube, href: 'https://www.youtube.com/channel/UCQJAWpkrWaBwhfxvc0H8ahw' },
     { 
@@ -19,7 +19,7 @@ const SocialLinks: React.FC = () => {
   ];
 
   return (
-    <div className="flex justify-between w-full max-w-[336px] mx-auto mb-8">
+    <div className="flex justify-between w-full max-w-[312px] mx-auto mb-5">
       {socialPlatforms.map((platform, index) => {
         const IconComponent = platform.icon;
         return (
@@ -28,10 +28,10 @@ const SocialLinks: React.FC = () => {
             href={platform.href}
             target="_blank"
             rel="noopener noreferrer"
-            className="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center backdrop-blur-sm transition-all duration-200 hover:bg-white/30 hover:scale-110 active:scale-95"
+            className="glass w-12 h-12 rounded-full flex items-center justify-center"
             aria-label={platform.name}
           >
-            <IconComponent className="w-6 h-6 text-white" />
+            <IconComponent className="w-[21px] h-[21px] text-white" strokeWidth={1.75} />
           </a>
         );
       })}

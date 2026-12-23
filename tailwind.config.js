@@ -4,9 +4,9 @@ export default {
   theme: {
     extend: {
       colors: {
-        'vst-green-top': '#3F8C4B',
-        'vst-green-bottom': '#60B446',
-        'vst-green': '#306E3C',
+        'vst-green-top': '#276B39',
+        'vst-green-bottom': '#41843A',
+        'vst-green': '#1F5230',
       },
     },
   },
