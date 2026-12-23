@@ -19,7 +19,7 @@ const SocialLinks: React.FC = () => {
   ];
 
   return (
-    <div className="flex justify-center space-x-6 mb-8">
+    <div className="flex justify-between w-full max-w-[336px] mx-auto mb-8">
       {socialPlatforms.map((platform, index) => {
         const IconComponent = platform.icon;
         return (
