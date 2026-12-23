@@ -7,19 +7,21 @@ const MainLinkCard: React.FC = () => {
         href="https://www.vsttractors.com/"
         target="_blank"
         rel="noopener noreferrer"
-        className="block bg-white rounded-3xl overflow-hidden shadow-lg transition-all duration-200 hover:shadow-xl hover:scale-[1.02] active:scale-[0.98]"
+        className="block rounded-3xl overflow-hidden shadow-lg transition-all duration-200 hover:shadow-xl hover:scale-[1.02] active:scale-[0.98]"
       >
         <div className="relative">
           <img 
-            src="/5d34a715-b0c3-4151-b5a2-7b2863021c65_image.webp" 
+            src="/tractor-card.webp" 
             alt="VST Tillers Tractors" 
-            className="w-full object-cover"
+            width={898}
+            height={506}
+            className="block w-full h-auto"
           />
           
           <div className="absolute bottom-4 left-4">
-            <h3 className="text-white font-semibold text-lg drop-shadow-lg">
+            <p className="text-white font-semibold text-base sm:text-lg drop-shadow-lg">
               Visit our website
-            </h3>
+            </p>
           </div>
         </div>
       </a>

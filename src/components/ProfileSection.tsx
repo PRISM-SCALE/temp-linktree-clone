@@ -3,11 +3,13 @@ import React from "react";
 const ProfileSection: React.FC = () => {
   return (
     <div className="text-center mb-8">
-      <div className="flex items-center justify-center">
+      <div className="flex items-center justify-center mb-6">
         <img
-          src="https://prismscales3.s3.ap-southeast-1.amazonaws.com/branding-prismscale-assets/Gemini_Generated_Image_gf9iiagf9iiagf9i.png"
+          src="/vst-logo.webp"
           alt="VST Tillers Tractors Logo"
-          className="h-32 w-auto object-contain block mix-blend-screen"
+          width={640}
+          height={220}
+          className="w-64 h-auto"
         />
       </div>
 

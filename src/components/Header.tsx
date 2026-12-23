@@ -25,8 +25,10 @@ const handleShare = async () => {
 
 const Header: React.FC = () => {
   return (
-    <div className="flex justify-end items-center mb-8">
+    <div className="flex justify-end items-center mb-4">
       <button 
+        type="button"
+        aria-label="Share this page"
         onClick={handleShare}
         className="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center backdrop-blur-sm transition-all duration-200 hover:bg-white/30 hover:scale-110"
       >
