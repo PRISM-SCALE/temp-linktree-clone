@@ -19,7 +19,7 @@ const SocialLinks: React.FC = () => {
   ];
 
   return (
-    <div className="flex justify-between w-full max-w-[336px] mx-auto mb-8">
+    <div className="grid grid-cols-5 gap-1.5 min-[360px]:gap-2">
       {socialPlatforms.map((platform, index) => {
         const IconComponent = platform.icon;
         return (
@@ -28,10 +28,10 @@ const SocialLinks: React.FC = () => {
             href={platform.href}
             target="_blank"
             rel="noopener noreferrer"
-            className="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center backdrop-blur-sm transition-all duration-200 hover:bg-white/30 hover:scale-110 active:scale-95"
+            className="glass-control pressable flex h-[52px] items-center justify-center rounded-[14px]"
             aria-label={platform.name}
           >
-            <IconComponent className="w-6 h-6 text-white" />
+            <IconComponent className="h-[22px] w-[22px]" />
           </a>
         );
       })}

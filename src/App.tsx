@@ -1,29 +1,29 @@
 import Header from "./components/Header";
-import ProfileSection from "./components/ProfileSection";
 import MainLinkCard from "./components/MainLinkCard";
 import SocialLinks from "./components/SocialLinks";
+import WhatsAppButton from "./components/WhatsAppButton";
 
 function App() {
   return (
-    <div className="min-h-screen flex justify-center bg-vst-green">
-      <div className="w-full max-w-xl sm:mt-[5vh] sm:rounded-t-3xl px-4 py-6 bg-gradient-to-b from-vst-green-top to-vst-green-bottom flex flex-col">
+    <div className="relative isolate flex min-h-screen min-h-svh items-center justify-center overflow-hidden px-4 py-6 text-white">
+      <div className="backdrop" aria-hidden="true" />
+      <img
+        src="/vst-wheel.webp"
+        alt=""
+        width={600}
+        height={584}
+        className="wheel"
+      />
+      <main className="glass-panel flex w-full max-w-md flex-col gap-4 p-3 min-[360px]:p-5">
         <Header />
-        <ProfileSection />
+        <p className="text-pretty text-sm leading-normal min-[400px]:text-[15px] min-[400px]:leading-relaxed text-[#E3F3DF]">
+          Welcome to VST Tillers Tractors! Tap the card to explore our site &
+          follow our socials below for the latest updates, news & innovations.
+        </p>
         <MainLinkCard />
+        <WhatsAppButton />
         <SocialLinks />
-        {/* Footer pinned to bottom */}
-        <div className="mt-auto pt-2 pb-6 text-center text-sm font-medium text-white/90">
-          Join our WhatsApp Channel:{" "}
-          <a
-            href="https://whatsapp.com/channel/0029VbAsYj46RGJIRJp6Mn1J"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="underline hover:text-white transition-colors ml-1"
-          >
-            Click here
-          </a>
-        </div>
-      </div>
+      </main>
     </div>
   );
 }
