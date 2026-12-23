@@ -6,7 +6,8 @@ import SocialLinks from "./components/SocialLinks";
 function App() {
   return (
     <div className="min-h-screen flex justify-center bg-vst-green">
-      <div className="w-full max-w-xl sm:mt-[5vh] sm:rounded-t-[32px] px-6 sm:px-10 py-6 bg-gradient-to-b sm:shadow-[inset_0_1px_0_rgb(255_255_255/0.25),0_24px_80px_rgb(0_0_0/0.16)] from-vst-green-top to-vst-green-bottom flex flex-col">
+      <div className="relative isolate overflow-hidden w-full max-w-xl sm:mt-[5vh] sm:rounded-t-[32px] px-6 sm:px-10 py-6 bg-gradient-to-b sm:shadow-[inset_0_1px_0_rgb(255_255_255/0.25),0_24px_80px_rgb(0_0_0/0.16)] from-vst-green-top to-vst-green-bottom flex flex-col">
+        <div className="drift absolute inset-0 -z-10" aria-hidden="true" />
         <Header />
         <main className="my-auto pb-10">
           <ProfileSection />
