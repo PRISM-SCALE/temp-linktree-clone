@@ -7,12 +7,12 @@ const MainLinkCard: React.FC = () => {
         href="https://www.vsttractors.com/"
         target="_blank"
         rel="noopener noreferrer"
-        className="block rounded-3xl overflow-hidden ring-1 ring-white/25 shadow-[0_20px_48px_-12px_rgb(6_30_14/0.55)] transition-transform duration-300 hover:scale-[1.01] active:scale-[0.99]"
+        className="block rounded-3xl overflow-hidden ring-1 ring-white/25 shadow-[0_20px_48px_-12px_rgb(6_30_14/0.55)] motion-safe:transition-transform duration-300 motion-safe:hover:scale-[1.01] motion-safe:active:scale-[0.99]"
       >
         <div className="relative">
           <img 
             src="/tractor-card.webp" 
-            alt="VST Tillers Tractors" 
+            alt="Red VST compact tractor on a green field" 
             width={898}
             height={506}
             className="block w-full h-auto"

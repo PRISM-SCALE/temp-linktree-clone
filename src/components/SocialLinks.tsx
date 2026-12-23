@@ -4,7 +4,7 @@ import { Facebook, Instagram, Linkedin, Youtube } from 'lucide-react';
 const SocialLinks: React.FC = () => {
   const socialPlatforms = [
     { name: 'Facebook', icon: Facebook, href: 'https://www.facebook.com/vsttillers' },
-    { name: 'Instagram', icon: Instagram, href: 'https://instagram.com/vsttillerstractors' },
+    { name: 'Instagram', icon: Instagram, href: 'https://www.instagram.com/vsttillerstractors_official/' },
     { name: 'LinkedIn', icon: Linkedin, href: 'https://www.linkedin.com/company/vsttillers' },
     { name: 'YouTube', icon: Youtube, href: 'https://www.youtube.com/channel/UCQJAWpkrWaBwhfxvc0H8ahw' },
     { 

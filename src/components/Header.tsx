@@ -1,6 +1,8 @@
 import React from 'react';
 import { Share } from 'lucide-react';
 
+const showLink = () => window.prompt('Copy this link to share:', window.location.href);
+
 const handleShare = async () => {
   if (navigator.share) {
     try {
@@ -10,15 +12,16 @@ const handleShare = async () => {
         url: window.location.href,
       });
     } catch (error) {
-      console.log('Error sharing:', error);
+      // Closing the share sheet is not a failure
+      if ((error as Error).name !== 'AbortError') showLink();
     }
   } else {
     // Fallback for browsers that don't support Web Share API
     try {
       await navigator.clipboard.writeText(window.location.href);
       alert('Link copied to clipboard!');
-    } catch (error) {
-      console.log('Error copying to clipboard:', error);
+    } catch {
+      showLink();
     }
   }
 };
