@@ -1,29 +1,30 @@
 import Header from "./components/Header";
+import ProfileSection from "./components/ProfileSection";
 import MainLinkCard from "./components/MainLinkCard";
 import SocialLinks from "./components/SocialLinks";
-import WhatsAppButton from "./components/WhatsAppButton";
 
 function App() {
   return (
-    <div className="relative isolate flex min-h-screen min-h-svh items-center justify-center overflow-hidden px-4 py-6 text-white">
-      <div className="backdrop" aria-hidden="true" />
-      <img
-        src="/vst-wheel.webp"
-        alt=""
-        width={600}
-        height={584}
-        className="wheel"
-      />
-      <main className="glass-panel flex w-full max-w-md flex-col gap-4 p-3 min-[360px]:p-5">
+    <div className="min-h-screen flex justify-center bg-vst-green">
+      <div className="w-full max-w-xl sm:mt-[5vh] sm:rounded-t-[32px] px-6 sm:px-10 py-6 bg-gradient-to-b sm:shadow-[inset_0_1px_0_rgb(255_255_255/0.25),0_24px_80px_rgb(0_0_0/0.25)] from-vst-green-top to-vst-green-bottom flex flex-col">
         <Header />
-        <p className="text-pretty text-sm leading-normal min-[400px]:text-[15px] min-[400px]:leading-relaxed text-[#E3F3DF]">
-          Welcome to VST Tillers Tractors! Tap the card to explore our site &
-          follow our socials below for the latest updates, news & innovations.
-        </p>
-        <MainLinkCard />
-        <WhatsAppButton />
-        <SocialLinks />
-      </main>
+        <div className="my-auto pb-10">
+          <ProfileSection />
+          <MainLinkCard />
+          <SocialLinks />
+          <p className="text-center text-sm font-medium text-white min-[360px]:text-[15px]">
+            Join our WhatsApp Channel:{" "}
+            <a
+              href="https://whatsapp.com/channel/0029VbAsYj46RGJIRJp6Mn1J"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block py-3 underline underline-offset-4"
+            >
+              Click here
+            </a>
+          </p>
+        </div>
+      </div>
     </div>
   );
 }
